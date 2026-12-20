@@ -1,0 +1,17 @@
+{
+  "name": "retro-game-replication",
+  "displayName": "Retro Game Replication",
+  "description": "Battle-tested Antigravity skill and 4-layer quality-gate playbook for faithful 8-bit FC/NES and early arcade browser game replicas (zero-dependency HTML5 Canvas + Web Audio 2A03 synthesis).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Albert73277",
+    "url": "https://github.com/Albert73277"
+  },
+  "homepage": "https://github.com/Albert73277/retro-game-replication/tree/antigravity",
+  "repository": "https://github.com/Albert73277/retro-game-replication",
+  "suggestedPrompts": [
+    "Replicate FC Adventure Island II in zero-dependency HTML5 Canvas + Web Audio 2A03 starting from a Gate 0 reference spec.",
+    "Audit this retro NES HTML5 Canvas game against all 4 verification layers (audio bar alignment, sprite grounding, physics, and browser screenshots).",
+    "Evaluate whether this classic arcade game is feasible as a pure-code replica or requires an asset-driven pipeline."
+  ]
+}

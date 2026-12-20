@@ -1,4 +1,4 @@
-# retro-game-replication (Claude Code Edition)
+# retro-game-replication (Antigravity Edition)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/Albert73277/retro-game-replication?color=blue)](https://github.com/Albert73277/retro-game-replication/releases)
@@ -8,10 +8,10 @@ English | [简体中文](README.md)
 > **Branches (pick the one matching your client):**
 > | Branch | Platform | Author | Quick Download |
 > |---|---|---|---|
-> | **[`main`](https://github.com/Albert73277/retro-game-replication/tree/main)** *(current)* | **Claude Code** (with `.claude-plugin/`) | Albert73277 | [Download Claude Code ZIP](https://github.com/Albert73277/retro-game-replication/archive/refs/heads/main.zip) |
-> | **[`antigravity`](https://github.com/Albert73277/retro-game-replication/tree/antigravity)** | **Google Antigravity** (with `plugin.json`) | Albert73277 | [Download Antigravity ZIP](https://github.com/Albert73277/retro-game-replication/archive/refs/heads/antigravity.zip) |
+> | **[`main`](https://github.com/Albert73277/retro-game-replication/tree/main)** | **Claude Code** (with `.claude-plugin/`) | Albert73277 | [Download Claude Code ZIP](https://github.com/Albert73277/retro-game-replication/archive/refs/heads/main.zip) |
+> | **[`antigravity`](https://github.com/Albert73277/retro-game-replication/tree/antigravity)** *(current)* | **Google Antigravity** (with `plugin.json`) | Albert73277 | [Download Antigravity ZIP](https://github.com/Albert73277/retro-game-replication/archive/refs/heads/antigravity.zip) |
 
-A battle-tested **Claude Code** skill and anti-pitfall playbook for replicating classic **8-bit FC/NES and early arcade games** in zero-dependency HTML5 Canvas + Web Audio API (2A03 synthesis).
+A battle-tested **Google Antigravity** plugin and anti-pitfall playbook for replicating classic **8-bit FC/NES and early arcade games** in zero-dependency HTML5 Canvas + Web Audio API (2A03 synthesis).
 
 ## The 5 Quality Gates
 
@@ -25,19 +25,30 @@ A battle-tested **Claude Code** skill and anti-pitfall playbook for replicating 
 
 > Distilled from real retro-game replication retrospectives. Contains no copyrighted ROMs, sprite sheets, audio recordings, secrets, or personal machine paths.
 
-## Installation (Claude Code)
+## Installation (Antigravity)
 
-### Option 1: Plugin Marketplace (Recommended)
+### Option 1: Global Antigravity Plugin (Recommended)
 
-```text
-/plugin marketplace add Albert73277/retro-game-replication
-/plugin install retro-game-replication@retro-game-replication
+Toggle on/off as a single plugin and keep in sync with `git pull` / `git push`:
+
+**macOS / Linux:**
+
+```bash
+git clone -b antigravity https://github.com/Albert73277/retro-game-replication.git ~/.gemini/config/plugins/retro-game-replication
 ```
+
+**Windows PowerShell:**
+
+```powershell
+git clone -b antigravity https://github.com/Albert73277/retro-game-replication.git "$env:USERPROFILE\.gemini\config\plugins\retro-game-replication"
+```
+
+After cloning, manage `retro-game-replication` in Antigravity's Customizations view.
 
 ### Option 2: Standalone Skill
 
-- **Global skill**: copy `skills/retro-game-replication` into `~/.claude/skills/`
-- **Project skill**: copy `skills/retro-game-replication` into `<project>/.claude/skills/` (or `<project>/.agents/skills/`)
+- **Global skill**: copy `skills/retro-game-replication` into `~/.gemini/config/skills/`
+- **Project skill**: copy `skills/retro-game-replication` into `<project>/.agents/skills/`
 
 ## Example Prompts
 
@@ -51,9 +62,7 @@ The skill triggers automatically when matching retro game replication tasks, or 
 
 ```text
 retro-game-replication/
-├── .claude-plugin/
-│   ├── marketplace.json
-│   └── plugin.json
+├── plugin.json
 ├── skills/
 │   └── retro-game-replication/
 │       └── SKILL.md

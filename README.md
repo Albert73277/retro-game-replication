@@ -1,4 +1,4 @@
-# retro-game-replication (Claude Code Edition)
+# retro-game-replication (Antigravity Edition)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/Albert73277/retro-game-replication?color=blue)](https://github.com/Albert73277/retro-game-replication/releases)
@@ -8,10 +8,10 @@
 > **版本与分支导航（请按你的客户端选择对应分支）：**
 > | 分支 | 适用平台 | 署名 | 快速下载 / 安装 |
 > |---|---|---|---|
-> | **[`main`](https://github.com/Albert73277/retro-game-replication/tree/main)** *(当前分支)* | **Claude Code**（含 `.claude-plugin/`） | Albert73277 | [下载 Claude Code 版 ZIP](https://github.com/Albert73277/retro-game-replication/archive/refs/heads/main.zip) |
-> | **[`antigravity`](https://github.com/Albert73277/retro-game-replication/tree/antigravity)** | **Google Antigravity**（含 `plugin.json`） | Albert73277 | [下载 Antigravity 版 ZIP](https://github.com/Albert73277/retro-game-replication/archive/refs/heads/antigravity.zip) |
+> | **[`main`](https://github.com/Albert73277/retro-game-replication/tree/main)** | **Claude Code**（含 `.claude-plugin/`） | Albert73277 | [下载 Claude Code 版 ZIP](https://github.com/Albert73277/retro-game-replication/archive/refs/heads/main.zip) |
+> | **[`antigravity`](https://github.com/Albert73277/retro-game-replication/tree/antigravity)** *(当前分支)* | **Google Antigravity**（含 `plugin.json`） | Albert73277 | [下载 Antigravity 版 ZIP](https://github.com/Albert73277/retro-game-replication/archive/refs/heads/antigravity.zip) |
 
-一个面向 **Claude Code**（及通用 Agent）的复古游戏复刻防踩坑实战 Skill，总结自多款零依赖 HTML5 Canvas + Web Audio API 复刻项目的真实复盘，覆盖 **FC/NES 与早期街机** 复刻过程中最高频的翻车点。
+一个面向 **Google Antigravity** 的复古游戏复刻防踩坑实战插件，总结自多款零依赖 HTML5 Canvas + Web Audio API 复刻项目的真实复盘，覆盖 **FC/NES 与早期街机** 复刻过程中最高频的翻车点。
 
 ## 核心五大质量门禁
 
@@ -25,23 +25,34 @@
 
 > 内容全部沉淀自复古游戏复刻工程的实战复盘与迭代，不包含任何受版权保护的 ROM、精灵图集、原声音频、密钥或个人本机路径。
 
-## 安装（Claude Code）
+## 安装（Antigravity）
 
-### 方式一：通过 Plugin Marketplace 安装（推荐）
+### 方式一：作为 Antigravity 插件全局安装（推荐）
 
-```text
-/plugin marketplace add Albert73277/retro-game-replication
-/plugin install retro-game-replication@retro-game-replication
+可直接作为单个 Plugin 一键启用或停用，也方便后续 `git pull` / `git push` 同步更新：
+
+**macOS / Linux：**
+
+```bash
+git clone -b antigravity https://github.com/Albert73277/retro-game-replication.git ~/.gemini/config/plugins/retro-game-replication
 ```
 
-### 方式二：作为独立 Skill 安装
+**Windows PowerShell：**
 
-- **全局 Skill**：将 `skills/retro-game-replication` 复制到 `~/.claude/skills/`
-- **单项目 Skill**：将 `skills/retro-game-replication` 复制到 `<project>/.claude/skills/`（或通用 `<project>/.agents/skills/`）
+```powershell
+git clone -b antigravity https://github.com/Albert73277/retro-game-replication.git "$env:USERPROFILE\.gemini\config\plugins\retro-game-replication"
+```
+
+安装后可在 Antigravity 的 Customizations 页面中查看并开关 `retro-game-replication`。
+
+### 方式二：仅安装为独立 Skill
+
+- **全局 Skill**：将 `skills/retro-game-replication` 复制到 `~/.gemini/config/skills/`
+- **单项目 Skill**：将 `skills/retro-game-replication` 复制到 `<project>/.agents/skills/`
 
 ## 使用示例
 
-安装后无需手动调用，Agent 会根据任务关键词自动激活。也可以显式说明：
+安装后无需手动调用，Agent 会根据任务关键词自动匹配。也可以显式要求：
 
 - 「帮我用零依赖 HTML5 Canvas + Web Audio 2A03 复刻 FC《冒险岛2》，先做 Gate 0 参考规格评估。」
 - 「核对这个像素游戏的复刻质量，跑完 4 层验证（音轨小节对齐、底脚贴地、物理可达性和浏览器并排截图）。」
@@ -51,9 +62,7 @@
 
 ```text
 retro-game-replication/
-├── .claude-plugin/
-│   ├── marketplace.json
-│   └── plugin.json
+├── plugin.json
 ├── skills/
 │   └── retro-game-replication/
 │       └── SKILL.md
