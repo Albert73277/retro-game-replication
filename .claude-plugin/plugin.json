@@ -1,0 +1,24 @@
+{
+  "name": "retro-game-replication",
+  "description": "Anti-pitfall playbook and 4-layer quality-gate skill for replicating classic 8-bit FC/NES and early arcade browser games (zero-dependency HTML5 Canvas + Web Audio 2A03 synthesis), with an explicit 8-bit vs. 16-bit feasibility boundary.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Albert73277"
+  },
+  "homepage": "https://github.com/Albert73277/retro-game-replication",
+  "repository": "https://github.com/Albert73277/retro-game-replication",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-skills",
+    "agent-skills",
+    "retro-games",
+    "nes",
+    "fc",
+    "famicom",
+    "arcade",
+    "pixel-art",
+    "html5-canvas",
+    "web-audio"
+  ]
+}
