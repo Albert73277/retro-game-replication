@@ -9,7 +9,7 @@
     {
       "name": "retro-game-replication",
       "description": "Anti-pitfall playbook and 4-layer quality-gate skill for faithful 8-bit FC/NES browser game replicas (reference-first spec, 24-tick 2A03 audio, pacing/hitboxes, pixel grounding, and 4-layer verification).",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "category": "development",
       "source": "./",
       "author": {
